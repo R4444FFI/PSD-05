@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.7">
+  <diagram id="MainProgram" name="TA 5">
+    <mxGraphModel dx="1475" dy="2054" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m_start" value="Mulai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000" parent="1" vertex="1">
+          <mxGeometry x="300" y="-80" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="m_decl" value="Produk *gudang = nullptr;&lt;div&gt;&amp;nbsp;int pilih, id&lt;/div&gt;" style="rectangle;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF" parent="1" vertex="1">
+          <mxGeometry x="245" y="-20" width="210" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="m_end" value="Selesai Program" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000" parent="1" vertex="1">
+          <mxGeometry x="1000" y="397.5" width="180" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="me1" style="endArrow=classic;html=1;strokeColor=#000000" parent="1" source="m_start" target="m_decl" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="me2" style="endArrow=classic;html=1;strokeColor=#000000;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="m_decl" target="GkVtveLZ5mbtJNd_2HnF-3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="495.7692307692307" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="GkVtveLZ5mbtJNd_2HnF-2" target="GkVtveLZ5mbtJNd_2HnF-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-2" value="1: Tambah Produk&lt;br&gt;Input id&lt;br&gt;gudang = tambahProduk(gudang, id)&lt;br&gt;tampilkan pesan" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="360" width="190" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="GkVtveLZ5mbtJNd_2HnF-3" target="GkVtveLZ5mbtJNd_2HnF-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-3" value="output (1.Tambah 2.Hapus 3.Tampilkan 4.Keluar)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="245" y="60" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="GkVtveLZ5mbtJNd_2HnF-5" target="GkVtveLZ5mbtJNd_2HnF-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-5" value="input(pilih)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="265" y="200" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="GkVtveLZ5mbtJNd_2HnF-7" target="GkVtveLZ5mbtJNd_2HnF-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-7" value="2: Hapus Produk&lt;br&gt;Input id&lt;br&gt;gudang = hapusProduk(gudang, id)&lt;br&gt;tampilkan pesan" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="360" width="190" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="GkVtveLZ5mbtJNd_2HnF-9" target="GkVtveLZ5mbtJNd_2HnF-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-9" value="3: Tampilkan Produk (Urut ID)&lt;br&gt;tampilProduk(gudang)" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="360" width="190" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="GkVtveLZ5mbtJNd_2HnF-12" target="m_end" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GkVtveLZ5mbtJNd_2HnF-12" value="4. Keluar" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="760" y="360" width="190" height="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
